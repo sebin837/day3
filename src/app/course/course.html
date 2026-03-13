@@ -1,0 +1,32 @@
+
+<div class="container">
+  <div class="row">
+
+@for (item of course; track item.id) {
+
+  <div class="col-md-4">
+    <div class="card mb-4">
+      <img src="{{item.image}}" class="card-img-top" alt="course image">
+
+      <div class="card-body text-center">
+        <h5 class="card-title">{{item.title}}</h5>
+        <p class="card-text">{{item.description}}</p>
+        <a href="#" class="btn btn-primary">See more</a>
+      </div>
+    </div>
+  </div>
+
+} @empty {
+  <p>There are no items.</p>
+}
+
+  </div>
+</div>
+
+
+
+
+
+
+
+
